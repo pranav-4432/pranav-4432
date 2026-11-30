@@ -13,12 +13,19 @@ the original three-column composition remains intact.
 <a href="https://github.com/pranav-4432/SAP-AI-Invoice-Processor"><img src="./cards/repo-SAP-AI-Invoice-Processor.svg" width="33.333%" alt="SAP AI Invoice Processor" /></a><a href="https://github.com/pranav-4432/EnterpriseGradeRAG"><img src="./cards/repo-EnterpriseGradeRAG.svg" width="33.333%" alt="Enterprise Grade RAG" /></a><a href="https://github.com/pranav-4432/AGILE-EYE-2.0"><img src="./cards/repo-AGILE-EYE-2.0.svg" width="33.333%" alt="AGILE EYE 2.0" /></a>
 </div>
 
+
 <p align="center">
-<a href="https://github.com/pranav-4432">GitHub</a>
-&nbsp;/&nbsp; <a href="https://github.com/pranav-4432?tab=repositories">Projects</a>
-&nbsp;/&nbsp; <a href="https://linkedin.com/in/pranavpawardev">LinkedIn</a>
-&nbsp;/&nbsp; <a href="mailto:pranavpawar5354@gmail.com">Email</a>
+  <a href="https://github.com/pranav-4432">GitHub</a>
+  &nbsp;/&nbsp;
+  <a href="https://github.com/pranav-4432?tab=repositories">Projects</a>
+  &nbsp;/&nbsp;
+  <a href="https://loquacious-sable-57ab38.netlify.app">Portfolio</a>
+  &nbsp;/&nbsp;
+  <a href="https://linkedin.com/in/pranavpawardev">LinkedIn</a>
+  &nbsp;/&nbsp;
+  <a href="mailto:pranavpawar5354@gmail.com">Email</a>
 </p>
+
 
 <!--
 Customization notes:
