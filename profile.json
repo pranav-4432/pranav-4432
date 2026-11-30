@@ -1,0 +1,45 @@
+{
+  "name": "Pranav Pawar",
+  "github_username": "pranav-4432",
+  "education": "B.E./B.Tech. (degree wording to confirm)",
+  "status": "Fresher",
+  "tagline": "Explore what I've built",
+  "career_interests": [
+    "AI/ML Engineer",
+    "Python Developer",
+    "GenAI Engineer",
+    "Software Developer"
+  ],
+  "skills": [
+    "Python",
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Generative AI",
+    "SQL",
+    "Object-Oriented Programming",
+    "Git and GitHub",
+    "REST APIs",
+    "Backend Development",
+    "Data Processing",
+    "Cloud Technologies"
+  ],
+  "contact": {
+    "linkedin_url": "https://linkedin.com/in/pranavpawardev",
+    "email": "pranavpawar5354@gmail.com"
+  },
+  "projects": [
+    {
+      "name": "SAP AI Invoice Processor",
+      "repository": "https://github.com/pranav-4432/SAP-AI-Invoice-Processor",
+      "impact": "85% reduction in processing cycle time (user-provided)"
+    },
+    {
+      "name": "EnterpriseGradeRAG",
+      "repository": "https://github.com/pranav-4432/EnterpriseGradeRAG"
+    },
+    {
+      "name": "AGILE EYE 2.0",
+      "repository": "https://github.com/pranav-4432/AGILE-EYE-2.0"
+    }
+  ]
+}
