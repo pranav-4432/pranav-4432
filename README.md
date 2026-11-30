@@ -8,7 +8,7 @@ the original three-column composition remains intact.
 <a href="https://github.com/pranav-4432"><img src="./cards/hero.svg" width="100%" alt="Pranav Pawar — AI/ML and software developer. Explore what I've built." /></a><br>
 <img src="./cards/heatmap.svg" width="100%" alt="Pranav Pawar's GitHub contribution heatmap, refreshed daily" /><br>
 <img src="./cards/activity.svg" width="100%" alt="GitHub coding activity and contribution statistics" /><br>
-<a href="https://github.com/pranav-4432?tab=repositories"><img src="./cards/build.svg" width="33.333%" alt="BUILD: featured projects" /></a><a href="https://github.com/pranav-4432"><img src="./cards/brand.svg" width="33.333%" alt="SKILLS: core technical skills" /></a><a href="https://github.com/pranav-4432"><img src="./cards/learn.svg" width="33.333%" alt="LEARN: education and career direction" /></a><br>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/title-coding-dark.svg" /><img src="./cards/title-coding-light.svg" width="100%" alt="What I'm currently building" /></picture><br>
 <a href="https://github.com/pranav-4432/SAP-AI-Invoice-Processor"><img src="./cards/repo-SAP-AI-Invoice-Processor.svg" width="33.333%" alt="SAP AI Invoice Processor" /></a><a href="https://github.com/pranav-4432/EnterpriseGradeRAG"><img src="./cards/repo-EnterpriseGradeRAG.svg" width="33.333%" alt="Enterprise Grade RAG" /></a><a href="https://github.com/pranav-4432/AGILE-EYE-2.0"><img src="./cards/repo-AGILE-EYE-2.0.svg" width="33.333%" alt="AGILE EYE 2.0" /></a>
 </div>
