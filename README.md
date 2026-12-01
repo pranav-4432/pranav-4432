@@ -12,5 +12,8 @@
 </div>
 
 <p align="center">
-<a href="https://pranav-4432.github.io">pranav-4432.github.io</a> &nbsp;/&nbsp; <a href="https://linkedin.com/in/pranavpawardev">linkedin</a> &nbsp;/&nbsp; <a href="mailto:pranavpawar5354@gmail.com">email</a> &nbsp;/&nbsp; <a href="https://github.com/pranav-4432">github</a>
+<a href="https://pranavpawar4432portfolio.netlify.app/">🌐 Portfolio</a> &nbsp;/&nbsp;
+<a href="https://linkedin.com/in/pranavpawardev">LinkedIn</a> &nbsp;/&nbsp;
+<a href="mailto:pranavpawar5354@gmail.com">Email</a> &nbsp;/&nbsp;
+<a href="https://github.com/pranav-4432">GitHub</a>
 </p>
