@@ -15,5 +15,4 @@
 <a href="https://pranavpawar4432portfolio.netlify.app/">🌐 Portfolio</a> &nbsp;/&nbsp;
 <a href="https://linkedin.com/in/pranavpawardev">LinkedIn</a> &nbsp;/&nbsp;
 <a href="mailto:pranavpawar5354@gmail.com">Email</a> &nbsp;/&nbsp;
-<a href="https://github.com/pranav-4432">GitHub</a>
 </p>
